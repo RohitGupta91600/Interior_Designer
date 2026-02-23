@@ -302,7 +302,7 @@ export default function Page() {
             studio@aura-arch.com
           </a>
           <p className="mt-40 text-[10px] uppercase tracking-[0.4em] text-neutral-400 font-bold">
-            © 2026 Aura & Arch Studio
+            © Created By Websites Creators Hub
           </p>
           <div className="h-24 lg:hidden" />
         </div>
